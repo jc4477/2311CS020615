@@ -1,0 +1,7 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Logging Middleware for Campus Evaluation",
+  "main": "index.js",
+  "type": "module"
+}
